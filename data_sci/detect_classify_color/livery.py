@@ -2,7 +2,7 @@
 import sys, torch, pandas as pd, numpy as np
 from PIL import Image
 from transformers import CLIPModel, CLIPProcessor
-ROOT = '/Users/fs-mk-mb-022/Downloads/cctv_images/'
+ROOT = 'cctv_images/'
 d = pd.read_csv(sys.argv[1]); b = d[(d.cls == 'bus') & (d.conf >= .4)].copy()
 b = b[(b.x2 - b.x1) * (b.y2 - b.y1) >= 600].reset_index(drop=True)  # ponytail: tiny far-away boxes are unclassifiable at 352px
 LAB = {'red_cream': 'a red and cream colored city bus', 'orange': 'an orange city bus',

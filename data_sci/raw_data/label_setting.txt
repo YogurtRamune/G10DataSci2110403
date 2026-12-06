@@ -1,0 +1,66 @@
+Bus annotation settings (updated for 4-class scheme)
+
+======================================================================
+0. หลักการ
+======================================================================
+- label เฉพาะรถเมล์ประจำทางในเมือง
+- 1 bbox ต่อ 1 รถเมล์ที่เห็น (หลายคัน/ภาพได้)
+- Scheme ลดจาก 7-class เดิมเหลือ 4-class เพราะ CCTV 352x288
+  แยก livery blue/white ย่อย ๆ ไม่ชัด (ดู section 3 ประวัติ)
+- ภาพอ้างอิงช่วง ส.ค. 2026 (รถ EV ใหม่ของ ขสมก. ส่งมอบ มี.ค. 2570 ไม่ควรอยู่)
+
+======================================================================
+1. Classes (4 ประเภท)
+======================================================================
+[1] ordinary  - รถครีม-แดง ขสมก. ไม่มีแอร์
+                ราคา 8 บาท (ทางด่วน 10, คืน 9.5)
+                สับสนกับ: euro2 (สีซีด/แสงเย็น)
+
+[2] ac        - รถแอร์ทุกชนิด (รวม ac_bmta cream+blue,
+                ac_pbc white-only, ngv ฟ้า, ev_private น้ำเงิน
+                EV เอกชน) เนื่องจาก CCTV แยก subtype ไม่ได้
+                ราคาแปรตามชนิด (ภายหลัง map จาก fare table)
+                สับสนกับ: ordinary (ถ้ามีแถบไม่ชัด)
+
+[3] euro2     - รถแอร์ ยูโร2 เหลือง/ส้ม ขสมก. ขนาดเต็ม
+                ราคา 13-25 บาท
+                สับสนกับ: ordinary (red_cream สีซีด)
+
+[4] skip      - ไม่ใช่รถเมล์ (รถบรรทุก/ตู้/ทัวร์/tuk-tuk/sedan)
+                skip_reason = 'not_bus'
+
+======================================================================
+2. CSV columns (ปัจจุบัน 13 cols) : claude_thaibus_labeled.csv
+======================================================================
+file, conf, x1, y1, x2, y2, lp, เขต, latitude, longitude,
+livery, skip_reason, note
+
+- file         : <cam_id>/<timestamped>.jpg relative path
+- x1,y1,x2,y2  : bbox pixel coords (จาก detector เดิม ไม่แก้)
+- lp           : livery probability จาก model เดิม (reference only)
+- เขต, lat, lng : camera location จาก cctv_info.csv
+- livery       : ordinary | ac | euro2 | skip   (annotator output)
+- conf         : 0-1 ความมั่นใจของ annotator (ไม่ใช่ model)
+- skip_reason  : 'not_bus' เมื่อ livery=skip; ว่างใน case อื่น
+- note         : audit trail เช่น 'merged from ngv'
+                 หรือ 'rule-mapped from livery_pred=X'
+
+======================================================================
+3. ประวัติการแก้ scheme (ต.ค.-ธ.ค. 2026)
+======================================================================
+- เริ่ม 7-class: ordinary/ac_bmta/ac_pbc/euro2/minibus/ngv/ev_private
+- Session 1: label 2,285 rows ด้วย 7-class; 1,053 rows ติด unclear
+- Session 2: rule-map unclear จาก livery_pred
+             (red_cream->ordinary, blue_ev->ngv, yellow/orange->euro2,
+              white_blue->ac_bmta)
+- Session 3: merge ngv+ac_bmta+ac_pbc+ev_private -> 'ac'
+             เพราะ CCTV 352x288 แยก blue/white subtype ไม่ได้
+             (confusion rate สูง, conf ส่วนใหญ่แค่ 0.3-0.5)
+- Session 4: drop livery_pred column (ข้อมูลยังอยู่ใน note)
+- Session 5 (current): expand sample 30->100/cam ด้วย manual label
+                       MoE worst case ลดจาก +-17.9% เหลือ +-9.8%
+
+======================================================================
+4. ไฟล์ label ที่ส่งออก
+======================================================================
+ชื่อ: claude_thaibus_labeled.csv
