@@ -1,6 +1,7 @@
 """Theme, cached data and sidebar filters shared by app.py and every page in views/."""
 from __future__ import annotations
 
+import importlib
 from types import SimpleNamespace
 
 import networkx as nx
@@ -10,6 +11,12 @@ import streamlit as st
 
 import bus_track_prep as bt
 import data_prep as dp
+
+# A long-running Streamlit process (e.g. a deployed app after a git pull) can still hold the copy of
+# data_prep it imported before the weather functions existed. Reloading updates that module in place,
+# so every page's `import data_prep` sees the current code.
+if not all(hasattr(dp, f) for f in ("summarize_weather", "build_camera_hours", "weather_effect")):
+    dp = importlib.reload(dp)
 
 FONT = "system-ui, -apple-system, 'Segoe UI', sans-serif"
 DAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]

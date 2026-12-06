@@ -30,6 +30,8 @@ COLOR_EXTRA_DIR = ROOT / "data_sci" / "color_and_extra"
 RAW_DIR = ROOT / "data_sci" / "raw_data"
 RAW_BUS_DIR = RAW_DIR / "bus_data"
 RAW_ROUTE_DIR = RAW_DIR / "route_data"
+if not (ROOT / "data_sci").is_dir():  # standalone copy (e.g. BIDashboard): everything sits in ./data
+    BUS_TRACK_DIR = COLOR_EXTRA_DIR = RAW_DIR = RAW_BUS_DIR = RAW_ROUTE_DIR = Path(__file__).resolve().parent / "data"
 TZ = "Asia/Bangkok"
 
 # ------------------------------------------------------------------ theme & constants

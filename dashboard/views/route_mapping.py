@@ -27,8 +27,8 @@ sel_cam = None if pick == cam_opts[0] else int(pick.split(" · ")[0])
 has_shapes = bt.SHAPES_CSV.exists()
 show_lines = f4.toggle("Overlay route lines", value=False, disabled=not has_shapes,
                        help="Draws downsampled GTFS route shapes." if has_shapes else
-                            "Needs data_sci/raw_data/route_data/shapes.csv (GTFS shapes), which is not in "
-                            "the repo. Add it to enable route lines.")
+                            f"Needs {bt.SHAPES_CSV.relative_to(bt.ROOT).as_posix()} (GTFS shapes), which is "
+                            "not in the repo. Add it to enable route lines.")
 
 filt = crc[(crc["dist_m"] <= dist_thr) & crc["agency_id"].isin(sel_ag)]
 dedup = bt.dedup_camera_routes(filt)

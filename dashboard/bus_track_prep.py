@@ -13,11 +13,15 @@ import numpy as np
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parent.parent
-BUS_TRACK_DIR = ROOT / "data_sci" / "bus_track"
-COLOR_EXTRA_DIR = ROOT / "data_sci" / "color_and_extra"
-RAW_DIR = ROOT / "data_sci" / "raw_data"
-RAW_BUS_DIR = RAW_DIR / "bus_data"
-SHAPES_CSV = RAW_DIR / "route_data" / "shapes.csv"  # GTFS shapes; gitignored, may be absent
+if (ROOT / "data_sci").is_dir():  # inside the G10 repo: read the data-science outputs where they live
+    BUS_TRACK_DIR = ROOT / "data_sci" / "bus_track"
+    COLOR_EXTRA_DIR = ROOT / "data_sci" / "color_and_extra"
+    RAW_DIR = ROOT / "data_sci" / "raw_data"
+    RAW_BUS_DIR = RAW_DIR / "bus_data"
+    SHAPES_CSV = RAW_DIR / "route_data" / "shapes.csv"  # GTFS shapes; gitignored, may be absent
+else:  # standalone copy (e.g. BIDashboard): everything sits in ./data
+    BUS_TRACK_DIR = COLOR_EXTRA_DIR = RAW_DIR = RAW_BUS_DIR = Path(__file__).resolve().parent / "data"
+    SHAPES_CSV = RAW_DIR / "shapes.csv"
 TZ = "Asia/Bangkok"
 
 # Detector livery codes that are city buses (the rest: truck, van, coach, other).
