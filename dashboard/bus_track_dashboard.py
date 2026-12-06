@@ -25,13 +25,18 @@ st.set_page_config(
 
 # ------------------------------------------------------------------ paths
 ROOT = Path(__file__).resolve().parent.parent
-BUS_TRACK_DIR = ROOT / "data_sci" / "bus_track"
-COLOR_EXTRA_DIR = ROOT / "data_sci" / "color_and_extra"
-RAW_DIR = ROOT / "data_sci" / "raw_data"
-RAW_BUS_DIR = RAW_DIR / "bus_data"
-RAW_ROUTE_DIR = RAW_DIR / "route_data"
-LABELED_BUS_CSV = ROOT / "data_sci" / "raw_data" / "claude_thaibus_labeled.csv"
-TAX_CSV = ROOT / "data_sci" / "raw_data" / "tax.csv"
+if (ROOT / "data_sci").is_dir():
+    BUS_TRACK_DIR = ROOT / "data_sci" / "bus_track"
+    COLOR_EXTRA_DIR = ROOT / "data_sci" / "color_and_extra"
+    RAW_DIR = ROOT / "data_sci" / "raw_data"
+    RAW_BUS_DIR = RAW_DIR / "bus_data"
+    RAW_ROUTE_DIR = RAW_DIR / "route_data"
+else:  # standalone copy (e.g. BIDashboard): everything sits in ./data
+    BUS_TRACK_DIR = COLOR_EXTRA_DIR = RAW_DIR = RAW_BUS_DIR = RAW_ROUTE_DIR = (
+        Path(__file__).resolve().parent / "data"
+    )
+LABELED_BUS_CSV = RAW_DIR / "claude_thaibus_labeled.csv"
+TAX_CSV = RAW_DIR / "tax.csv"
 TZ = "Asia/Bangkok"
 
 # ------------------------------------------------------------------ theme & constants
