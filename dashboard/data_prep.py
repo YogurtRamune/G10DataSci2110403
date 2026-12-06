@@ -203,6 +203,76 @@ def build_weather(cameras: pd.DataFrame) -> pd.DataFrame:
     return w.merge(cameras[["camera_id", "thai_name"]], on="camera_id", how="left")
 
 
+def summarize_weather(weather: pd.DataFrame, date: str | None = None) -> pd.DataFrame:
+    """One row per camera: weather over the whole week, or over one `date` (YYYY-MM-DD)."""
+    w = weather if date is None else weather[weather["date"] == date]
+    g = w.groupby("camera_id")
+    return pd.DataFrame({
+        "temp_mean": g["temperature_c"].mean(),
+        "temp_max": g["temperature_c"].max(),
+        "rain_mm": g["rain_mm"].sum(),
+        "rain_hours": g["rain_mm"].agg(lambda s: int((s > 0).sum())),
+        "wind_mean": g["wind_speed_kmh"].mean(),
+        "gust_max": g["wind_gust_kmh"].max(),
+    }).reset_index()
+
+
+def build_camera_hours(detections: pd.DataFrame, weather: pd.DataFrame,
+                       cameras: pd.DataFrame) -> pd.DataFrame:
+    """Camera x capture-hour panel joining CCTV detections to that hour's weather.
+
+    Open-Meteo rain is the total over the hour *ending* at the timestamp, so the
+    17:00 row describes 16:00-17:00 and is matched to snapshots taken 16:xx.
+    Snapshots per hour are not logged, so exposure is spread evenly:
+    image_count / (days x capture hours). `base` is what the camera usually sees at
+    that hour of day on that day type (weekday/weekend), leaving the hour itself out.
+    """
+    w = weather.copy()
+    w["hour_start"] = pd.to_datetime(w["date"] + " " + w["time"]) - pd.Timedelta(hours=1)
+    w = w[w["hour_start"].dt.hour.isin(CAPTURE_HOURS)]
+    d = detections.dropna(subset=["timestamp"])
+    hs = d["timestamp"].dt.floor("h")
+    hs = hs.where(hs.dt.hour.isin(CAPTURE_HOURS), hs - pd.Timedelta(hours=1))  # 21:00:xx -> 20:00
+    agg = (d.assign(hour_start=hs).groupby(["camera_id", "hour_start"])
+             .agg(n=("conf", "size"), conf_sum=("conf", "sum")).reset_index())
+    p = (w[["camera_id", "hour_start", "temperature_c", "rain_mm", "wind_speed_kmh", "wind_gust_kmh"]]
+         .merge(agg, on=["camera_id", "hour_start"], how="left")
+         .fillna({"n": 0, "conf_sum": 0.0}))
+    n_days = p["hour_start"].dt.normalize().nunique()
+    p = p.merge(cameras[["camera_id", "image_count"]], on="camera_id")
+    p["snaps"] = p["image_count"] / (n_days * len(CAPTURE_HOURS))
+    p["date"] = p["hour_start"].dt.strftime("%Y-%m-%d")
+    p["hour"] = p["hour_start"].dt.hour
+    p["weekend"] = p["hour_start"].dt.dayofweek >= 5
+    grp = p.groupby(["camera_id", "hour", "weekend"])["n"]
+    p["base"] = (grp.transform("sum") - p["n"]) / (grp.transform("size") - 1)
+    return p.drop(columns="image_count")
+
+
+def weather_effect(panel: pd.DataFrame, col: str, edges: list[float], labels: list[str],
+                   min_hours: int = 30, n_boot: int = 1000, seed: int = 0) -> pd.DataFrame:
+    """Detection index by weather band: detections / usual detections x 100.
+
+    95% interval from a bootstrap over cameras (hours of one camera are not independent).
+    """
+    p = panel.dropna(subset=["base"]).assign(
+        band=pd.cut(panel[col], edges, labels=labels, right=False))
+    rng = np.random.default_rng(seed)
+    rows = []
+    for band, g in p.groupby("band", observed=True):
+        if len(g) < min_hours:
+            continue
+        per_cam = g.groupby("camera_id")[["n", "base"]].sum()
+        n, b = per_cam["n"].to_numpy(), per_cam["base"].to_numpy()
+        idx = rng.integers(0, len(n), size=(n_boot, len(n)))
+        boot = 100 * n[idx].sum(1) / np.maximum(b[idx].sum(1), 1e-9)
+        rows.append({"band": band, "hours": len(g), "detections": int(g["n"].sum()),
+                     "index": 100 * n.sum() / b.sum() if b.sum() else np.nan,
+                     "lo": np.percentile(boot, 2.5), "hi": np.percentile(boot, 97.5),
+                     "conf": g["conf_sum"].sum() / g["n"].sum() if g["n"].sum() else np.nan})
+    return pd.DataFrame(rows)
+
+
 def build_camera_routes(cameras: pd.DataFrame, rs: pd.DataFrame, routes: pd.DataFrame,
                         trip_hourly: pd.DataFrame, radius_m: float = 300) -> pd.DataFrame:
     """Bus routes that could appear in each camera's view.
@@ -329,4 +399,10 @@ if __name__ == "__main__":
                                                   "seen_per_100_snapshots"]].describe().round(1).to_string())
     print("spearman(scheduled, seen):",
           round(cs["scheduled_per_day"].corr(cs["seen_per_100_snapshots"], method="spearman"), 2))
+    ch = build_camera_hours(t["detections"], t["weather"], t["cameras"])
+    assert len(ch) == len(t["cameras"]) * 7 * len(CAPTURE_HOURS), len(ch)
+    assert ch["n"].sum() == len(t["detections"]), "detections lost joining to weather hours"
+    fx = weather_effect(ch, "rain_mm", [1, np.inf], ["rain >= 1 mm"]).iloc[0]
+    print(f"vehicles seen in rain >= 1 mm vs usual: {fx['index'] - 100:+.1f}% "
+          f"(95% {fx['lo'] - 100:+.1f}% to {fx['hi'] - 100:+.1f}%)")
     print("\nOK", {k: len(v) for k, v in t.items()})

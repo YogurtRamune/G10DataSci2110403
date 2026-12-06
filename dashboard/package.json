@@ -2,8 +2,10 @@
   "name": "bi-dashboard",
   "private": true,
   "scripts": {
-    "start": "streamlit run dashboard.py",
-    "dev": "streamlit run dashboard.py --server.runOnSave true",
-    "prep": "python data_prep.py"
+    "start": "streamlit run app.py",
+    "dev": "streamlit run app.py --server.runOnSave true",
+    "bi": "streamlit run dashboard.py",
+    "bus-track": "streamlit run bus_track_dashboard.py",
+    "prep": "python data_prep.py && python bus_track_prep.py"
   }
 }
