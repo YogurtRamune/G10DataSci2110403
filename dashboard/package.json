@@ -1,0 +1,9 @@
+{
+  "name": "bi-dashboard",
+  "private": true,
+  "scripts": {
+    "start": "streamlit run dashboard.py",
+    "dev": "streamlit run dashboard.py --server.runOnSave true",
+    "prep": "python data_prep.py"
+  }
+}

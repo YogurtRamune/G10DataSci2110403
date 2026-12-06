@@ -1,0 +1,371 @@
+﻿route_id,agency_id,route_short_name,route_long_name
+258,BMTA,3-12E (102),แพรกษาบ่อดิน - เซ็นทรัลพระราม 3 (ทางด่วน);Praeksa Bodin - Central RAMA 3 (expressway)
+264,BMTA,1-12E (107),บางเขน - คลองเตย (ทางด่วน);Bangkhen - Klong Toey (Expressway)
+272,BMTA,4-20 (111),วงกลมเจริญนคร - ตลาดพลู;Circle Charoen Nakhon - Talad Phlu
+275,BMTA,1-21 (114),รังสิต - นครอินทร์; Rangsit -  Nakhon In
+288,TSB,1-13 (126),ศูนย์ราชการฯ แจ้งวัฒนะ - คลองตัน; Government Complex - Klong Tun
+291,BMTA,1-14E,บางเขน - สำโรง (ทางด่วน);Samrong - Bangkhen
+292,BMTA,1-14E,บางเขน - สำโรง (ทางด่วน);Samrong - Bangkhen
+293,BMTA,3-38 (13),คลองเตย - ห้วยขวาง - ปัฐวิกรณ์;Klong Toey - Huai Kwang - Patthavikon
+301,BMTA,3-47 (136),หมอชิต 2 - คลองเตย;Mochit 2 - Klongtoey
+302,BMTA,3-48 (137),วงกลมรัชดาภิเษก - รามคำแหง (วนซ้าย);CircleRatchadapisek - Ramkhamhaeng
+312,BMTA,3-17E (142),ฟาร์มจระเข้สมุทรปราการ - อู่แสมดำ (ทางด่วน);Samut Prakan Crocodile Farm - Samaedam (expressway)
+317,BMTA,3-18 (145),แพรกษาบ่อดิน - หมอชิต 2;Praksa-Bodin - Mochit 2
+323,TSB,1-15 (150),ปากเกร็ด - มีนบุรี;Pak Kret - Minburi
+325,BMTA,2-49 (156L) ,วงกลมอู่ใต้ทางด่วนรามอินทรา - ลาดพร้าว 71 (วนซ้าย);CircleRamintra - Ladprao 71
+330,BMTA,2-21E (166),เมืองทองธานี - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Muangthong Thani - Victory Monument (Expressway)
+332,BMTA,166 ศูนย์ราชการ,ศูนย์ราชการแจ้งวัฒนะ - อนุสาวรีย์ชัยสมรภูมิ;Government Complex - Victory Monument
+349,BMTA,3-20E (180),เมกาบางนา - เซ็นทรัลพระราม 3;Mega Bangna - Central RAMA 3
+352,BMTA,1-16 (185),แยกลำลูกกา - พระราม 9;Yaek Lumlukka - Rama 9
+354,TSB,1-17 (187),หมู่บ้านเอื้ออาทรคลอง 3 - อนุสาวรีย์ชัยสมรภูมิ;Muban Uea Athon Khlong 3 - Victory Monument
+355,BMTA,4-59 (189),กระทุ่มแบน - สถานีชุมทางตลิ่งชัน;Kratumban - Taling Chan Junction Railway Station 
+356,BMTA,2-51 (191),MRT พระนั่งเกล้า - เคหะคลองจั่น;MRT Phra Nang Klao - Klongchan Housing
+357,BMTA,3-50 (195),เดอะมอลล์ท่าพระ - คลองเตย;The Mall Tha Phra - Khlong Toei
+364,BMTA,4-4 (20),พระสมุทรเจดีย์ - ท่าดินแดง;Phra Samut Chedi - Tha Dindaeng
+368,BMTA,203,ท่าอิฐ - สนามหลวง;Tha It - Sanamluang
+373,BMTA,205 เดิม,เดอะมอลล์ท่าพระ - คลองเตย;The Mall Thaphra - Klongtoey Depot
+389,BMTA,3-7E (25),แพรกษาบ่อดิน - สนามหลวง;Phraeksa Bo Din - Sanam Luang
+392,BMTA,1-35E (26E),มีนบุรี - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Minburi - Victory Monument
+409,BMTA,2-5 (32),ปากเกร็ด - วัดโพธิ์;Pak Kret - Wat Pho
+411,BMTA,2-6 (33),ปทุมธานี - เทเวศร์;Pathumthani - Thewet
+412,TSB,34X,รังสิต - แยก คปอ.;Rangsit - Yaek Kor Por Aor
+421,TSB,1-5 (39),รังสิต - อนุสาวรีย์ชัยสมรภูมิ;Rungsit - Victory Monument
+422,TSB,1-4 (39),มหาวิทยาลัยธรรมศาสตร์(ศูนย์รังสิต) - บางเขน;Rangsit - bangkhen
+436,BMTA,3-41 (47),ท่าเรือคลองเตย - สนง.ที่ดินกรุงเทพฯ;Khlong Toey - Bangkok Metropolitan Land Office
+439,BMTA,2-43 (49),กรุงเทพอภิวัฒน์ - หัวลำโพง;Krung Thep Aphiwat - Hua Lamphong
+446,TSB,1-18E (504E),รังสิต - บางรัก(ทางด่วน);Rangsit - Krungthep Bridge
+455,BMTA,511 [ท],ฟาร์มจระเข้สมุทรปราการ - สายใต้ใหม่ (ตลิ่งชัน);Samut Prakan Crocodile Farm  - Southern bus (Talingchan)
+457,BMTA,515 ทางด่วน,เซ็นทรัลศาลายา - อนุสาวรีย์ชัยสมรภูมิ;Central Salaya - Victory Monument
+458,BMTA,2-25 (516),ม.บัวทองเคหะ - เทเวศร์;Buathong Keha Village - Thewet
+462,BMTA,1-68 (520),ตลาดไท - มีนบุรี;Talaad Thai - Minburi
+463,BMTA,1-22E (522),อู่รังสิต - อนุสาวรีย์ชัยสมรภูมิ;Rangsit - Victory Monument
+467,BMTA,2-9 (53R),เทเวศร์ - สนามหลวง (วนขวา);Thewet - Sanamluang
+471,BMTA,2-44 (54),อู่พระราม 9 - สุทธิสาร - โบสถ์แม่พระ (วนซ้าย);RAMA 9 - Sutthisan - Fatima Church (Turn left)
+474,BMTA,1-25 (543),ลำลูกกา คลอง 7 - บางเขน;Lumlukka Klong 7 - Bangkhen
+475,BMTA,1-34 (543ก),นนทบุรี - บางเขน;Nonthaburi - Bangkhen
+478,BMTA,S2 (554),[ท] สนามบินสุวรรณภูมิ - รังสิต;[E] Suvarnabhumi Airport - Rangsit
+486,BMTA,1-8 (59),รังสิต - สนามหลวง;Rangsit - Sanamluang
+487,BMTA,1-7E,รังสิต - สนามหลวง (ทางด่วน);Rangsit - Sanamluang (Expressway)
+495,BMTA,63 เดิม,MRT พระนั่งเกล้า - อนุสาวรีย์ชัยสมรภูมิ;MRT Phra Nang Klao - Victory Monument
+497,TSB,2-11 (64),กระทรวงสาธารณสุข - สนามหลวง;Ministry of Public Health - Sanamluang
+501,BMTA,3-43 (67),วัดเสมียนนารี - เซ็นทรัลพระราม 3;Temple Samiennaree - Central Rama 3
+502,BMTA,68 มหาชัย,สมุทรสาคร - บางลำพู;Samutsakhon - Bang Lamphu
+512,BMTA,2-14 (70),ประชานิเวศน์ 3 - สนามหลวง;Prachaniwet 3 - Sanamluang
+517,BMTA,3-46 (72),คลองเตย - เทเวศร์;Klongtoey - Thewet
+520,BMTA,2-45 (73),บ้านเอื้ออาทรบึงกุ่ม - สะพานพุทธ;Buengkum National Housing - Saphan Phut
+521,BMTA,74,คลองเตย - ห้วยขวาง ;Klong Toey - Huai Khwang
+526,BMTA,4-14 (76),แสมดำ - ประตูน้ำ;Samaedam - Pratunam
+545,TSB,88 เดิม,มจธ.บางขุนเทียน - ลาดหญ้า;KMUTT Bangkhunthian - Lat Ya
+551,BMTA,91,ม.เศรษฐกิจ (โรงเรียนอัสสัมชัญธนบุรี) - สนามหลวง;Setthakit Village - Sanamluang
+552,BMTA,91ก,สนามหลวง  - สนามหลวง 2;Sanamluang - Sanamluang 2
+560,BMTA,1-11 (95ก),รังสิต - บางกะปิ;Rangsit - Bangkapi
+564,TSB,2-15 (97),กระทรวงสาธารณสุข - รพ.สงฆ์;Ministry of Public Health - priest hospital
+567,BMTA,A2,สนามบินดอนเมือง - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Donmueng Airport - Victory Monument (expressway)
+568,BMTA,A3,สนามบินดอนเมือง - สวนลุมพินี (ทางด่วน);Donmueng Airport Bus Terminal - suan lum (expressway)
+569,BMTA,A4,สนามบินดอนเมือง - สนามหลวง (ทางด่วน);Donmueng Airport - Sanamluang (expressway)
+571,BMTA,S1,สนามบินสุวรรณภูมิ - สนามหลวง;suvarnabhumiairport - sanamliang
+1983,BMTA,356,มหาวิทยาลัยธรรมศาสตร์ (ศูนย์รังสิต) - บางบัวทอง - บางใหญ่;Thammasat University (Rangsit) - Bang Bua Thong - Bang Yai
+2031,TSB,1-1 (29),บางเขน - หัวลำโพง;Bang Khen - Vibhavadi Rangsit - Hua Lamphong
+2033,TSB,34,รังสิต - หัวลำโพง;Rangsit - Hua Lamphong 
+2034,TSB,1-9E,มธ.ศูนย์รังสิต - สนามหลวง (ทางด่วน);Thammasat (Rangsit) - Sanam Luang
+2037,BMTA,1-21 (114),รังสิต - นครอินทร์; Rangsit -  Nakhon In
+2046,TSB,S2 (554),รังสิต - สนามบินสุวรรณภูมิ;Rangsit - suvarnabhumiairport
+2051,TSB,3-1 (2),ปากน้ำ - สะพานพุทธ;Paknam - Saphan Phut
+2052,TSB,3-1 (2),ปากน้ำ - สะพานพุทธ;Paknam - Saphan Phut
+2053,TSB,3-2E (2E),ปู่เจ้าสมิงพราย - ท่าเรือสะพานพุทธ (ทางด่วน);Pu Chao Samingphrai - Memorial Bridge
+2057,TSB,1-31,ศูนย์ราชการฯ แจ้งวัฒนะ - คลองหลวง;Government Complex - Khlong Luang
+2060,TSB,1-37 (27),มีนบุรี - อนุสาวรีย์ชัยสมรภูมิ;Minburi - Victory Monument
+2063,TSB,1-39 (71),สวนสยาม - คลองเตย;Siam Park - Khlong Toei
+2064,BMTA,1-40 (93),หมู่บ้านนักกีฬาแหลมทอง - ท่าเรือสี่พระยา;Nakkila Laemthong Village - Si Phraya Pier
+2065,BMTA,1-40 (93),หมู่บ้านนักกีฬาแหลมทอง - ท่าเรือสี่พระยา;Nakkila Laemthong Village - Si Phraya Pier
+2066,BMTA,1-43 (96ก),มีนบุรี - แฮปปี้แลนด์;Minburi - Happyland
+2068,TSB,1-41 (92),เคหะร่มเกล้า - แฮปปี้แลนด์;Romklao Housing - Happyland
+2075,BMTA,1-42 (96),มีนบุรี - ถนนลาดพร้าว - สถานีขนส่งผู้โดยสารกรุงเทพฯ (จตุจักร);Minburi - Lat Phrao - Mo Chit Bus Terminal
+2076,TSB,1-44 (113),มีนบุรี - หัวลำโพง;Minburi - Hua Lamphong
+2078,TSB,1-45 (115),สวนสยาม - บางรัก;Siam Park - Bang Rak
+2079,TSB,1-47 (143),นิคมอุสาหกรรมนำไกร - มีนบุรี;Nam Krai Industrial Estate - Minburi
+2080,BMTA,1-50,เคหะร่มเกล้า - อนุสาวรีย์ชัยสมรภูมิ;National Housing Authority Rom Klao - Victory Monument
+2082,BMTA,3-4E (23E),ปากน้ำ - เทเวศร์ (ทางด่วน);Paknam - Thewet
+2087,TSB,1-52 (197),วงกลมมีนบุรี - หทัยราษฎร์ -  คู้บอน ;Minburi - Hathairat - Kubon
+2090,BMTA,1-55E (514E),มีนบุรี - ท่าเรือสี่พระยา (ทางด่วน);Minburi - Si Phraya
+2091,TSB,1-56 (517),พระจอมเกล้าลาดกระบัง -อนุสาวรีย์ชัยสมรภูมิ;KMITL - Victory Monument
+2093,TSB,1-58 (525),สวนสยาม - ลำลูกกาคลอง 12;Siam Park - Lamlukka
+2095,TSB,1-59 (526),สวนสยาม - หมู่บ้านเอื้ออาทรสันติสุข;Siam Park - Baan Eua Arthon Santisuk
+2096,TSB,S4 (549),มีนบุรี - สนามบินสุวรรณภูมิ ;Minburi - Suvarnabhumi Airport
+2097,TSB,S5 (550),แฮปปี้แลนด์ - สนามบินสุวรรณภูมิ ;Happy Land - Suvarnabhumi Airport
+2099,TSB,1-61,หมู่บ้านเอื้ออาทรสังฆสันติสุข - มีนบุรี;Baan Eua Arthon Santisuk - Minburi
+2103,BMTA,1-46 (131),แฮปปี้แลนด์ - บ้านเอื้ออาทรสันติสุข;Happy Land - Santisuk National Housing
+2104,TSB,1-49 (152),สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง - แฮปปี้แลนด์;KMITL - Happyland
+2106,TSB,2-3 (18),ตลาดท่าอิฐ - อนุสาวรีย์ชัยสมรภูมิ;Tha It Market - Victory Monument
+2107,BMTA,2-2,ท่าเรือปากเกร็ด - ท่าเรือสี่พระยา;Pak Kret Pier - Si Phraya Pier
+2108,BMTA,2-2,ท่าเรือปากเกร็ด - ท่าเรือสี่พระยา;Pak Kret Pier - Si Phraya Pier
+2114,TSB,2-38 (8),แฮปปี้แลนด์ - ท่าเรือสะพานพุทธ;Happyland - Saphan Phut Pier
+2120,BMTA,2-12 (66),ศูนย์ราชการแจ้งวัฒนะ - สถานีขนส่งผู้โดยสารกรุงเทพฯ(สายใต้เก่า);Sun Ratchakan Chaeng Watthana - Bangkok Bus Terminal (Southern) Pinklao
+2121,BMTA,2-12 (66),ศูนย์ราชการแจ้งวัฒนะ - สถานีขนส่งผู้โดยสารกรุงเทพฯ(สายใต้เก่า);Sun Ratchakan Chaeng Watthana - Bangkok Bus Terminal (Southern) Pinklao
+2122,TSB,2-13 (69),ท่าอิฐ - รามคําแหง;Tha It - Ramkhamhaeng
+2130,BMTA,2-10E (63E),ม.ราชพฤกษ์ - ประตูน้ำ (ทางด่วน);Rajapruk University - Pratunam Market (Expressway)
+2138,BMTA,2-24E (505),ท่าเรือปากเกร็ด - วงเวียนใหญ่ (ทางด่วน);Pak Kret Pier - Wongwian Yai (Expressway)
+2139,TSB,2-26 (545),ท่าน้ำนนทบุรี - พัฒนาการ;Nonthaburi Pier - Phatthanakan
+2140,TSB,2-27 (210),เมืองทองธานี - BTS บางหว้า;Muang Thong Thani - BTS Bang Wa
+2141,BMTA,2-31E (166 ศรีสมาน),ศรีสมาน - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Srisamarn - Victory Monument (Expressway)
+2142,TSB,2-35 (110),ประชานิเวศน์ 3 - เทเวศร์;Prachaniwet 3 - Thewet
+2148,TSB,3-8 (38),ม.รามคำแหง 2 - อนุสาวรีย์ชัยสมรภูมิ;Ramkhamhaeng 2 - Victory Monument
+2149,BMTA,2-39 (24),ประชานิเวศน์ 3 -  จุฬาลงกรณ์มหาวิทยาลัย;Prachaniwet 3 - Chulalongkorn University
+2151,BMTA,3-9E (45),หนามแดง - สี่พระยา (ทางด่วน);Nam Daeng - Siphaya
+2154,TSB,2-42 (44),เคหะคลองจั่น - ท่าเตียน;Housing Khlong Chan - Tha Tien
+2170,BMTA,2-46,สวนสยาม - สถานีรถไฟฟ้าสนามกีฬาแห่งชาติ;Siam Park - National Stadium BTS Station
+2183,BMTA,2-50 (178),แฮปปี้แลนด์ - เซ็นทรัลลาดพร้าว;Happy Land - Central Ladprao
+2184,BMTA,2-52 (204),หมอชิต 2 - ท่าน้ำราชวงศ์;Mochit - Ratchawong Pier
+2188,BMTA,3-10 (46),ม.รามคำแหง 2 - สี่พระยา;Ramkhamhaeng University 2 - Si Phaya Pier
+2193,TSB,S6 (555),สถานีขนส่งผู้โดยสารกรุงเทพฯ (จตุจักร ) - สนามบินสุวรรณภูมิ;Bangkok Bus Terminal (Chatuchak) - Suvarnabhumi Airport
+2194,TSB,4-1 (6),พระประแดง - บางลำพู; Phra Pradaeng - Banglamphu
+2197,BMTA,4-7E (21E),วัดคู่สร้าง - จุฬาลงกรณ์มหาวิทยาลัย (ทางด่วน);Wat Kusang - Chulalongkorn University
+2199,TSB,4-11 (43),เอกชัย - เทเวศร์;Ekachai - Thewet
+2202,TSB,4-3 (17),พระประแดง - อนุสาวรีย์ชัยสมรภูมิ;Phra Pradaeng - Victory Monument
+2205,BMTA,4-6 (21),วัดคู่สร้าง - มหานาค;Wat Kusang - Maha Nak
+2206,BMTA,4-6 (21),วัดคู่สร้าง - มหานาค;Wat Kusang - Maha Nak
+2211,TSB,3-13 (507),สำโรง - สายใต้ใหม่ (ตลิ่งชัน);Samrong - Southern Bus Terminal (Talingchan)
+2213,TSB,3-14 (132),เคหะบางพลี - BTS อุดมสุข;Bangphli National Housing - Udom Suk BTS Station
+2214,TSB,3-15 (133),เคหะบางพลี - BTS เอกมัย;Bangphli National Housing - BTS Ekkamai 
+2216,BMTA,3-16E (139),ม.รามคำแหง 2 - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Ramkhamhaeng 2 - Victory Monument
+2217,BMTA,4-12 (68),แสมดำ - บางลำพู;Samae Dam - Bang Lamphu
+2220,TSB,4-23E (140E),แสมดำ - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Samaedam - Victory Monument (Expressway)
+2222,TSB,4-26 (167),เคหะธนบุรี - สวนลุมพินี; Kheha Thonubri Bus Terminal- Lumphini Park
+2223,TSB,4-21 (120),สมุทรสาคร - แยกบ้านแขก;Samut Sakhon - Ban Khaek Intersection
+2225,TSB,4-37 (9),กัลปพฤกษ์ - สถานีรถไฟสามเสน;Kallaprapruk - Samsen Station
+2227,TSB,4-36 (7),เอกชัย - หัวลำโพง;Ekachai - Hua Lamphong
+2228,TSB,4-38 (28),สายใต้ใหม่ (ตลิ่งชัน) - ม.ราชภัฏจันทรเกษม;Bus Terminal Southern (Talingchan) - Chandrakasem Rajabhat University
+2230,TSB,4-39 (40), สายใต้ใหม่ (ตลิ่งชัน) - เอกมัย;Bus Terminal Southern (Talingchan) - Ekkamai
+2232,BMTA,4-43 (80),วัดศรีนวลธรรมวิมล - สนามหลวง;Wat Srinualthammawimol - Sanamluang
+2233,TSB,4-45 (81),อ้อมน้อย - สนามหลวง ;Aom Noi - Sanam Luang
+2237,TSB,S7 (558),ท่าอากาศยานนานาชาติสุวรรณภูมิ - เคหะธนบุรี (ทางด่วน);Suvarnabhumi Airport - Thon Buri Community Housing 2
+2238,TSB,4-46 (84),วัดไร่ขิง - สถานีรถไฟฟ้ากรุงธนบุรี;Wat Raikhing - BTS Krungthonburi
+2239,TSB,4-47 (89),สถานีขนส่งผู้โดยสารกรุงเทพฯ (ถนนบรมราชชนนี) - มหาวิทยาลัยเทคโนโลยีราชมงคล (วิทยาเขตกรุงเทพฯ);Bangkok Bus Terminal (Borommaratchachonnani Road) - RMUTK
+2241,BMTA,3-19E,แพรกษา - สถานีขนส่งผู้โดยสารกรุงเทพฯ (จตุจักร) (ทางด่วน);Praksa  - Mochit 2
+2242,BMTA,4-48 (7ก),อู่บรมราชชนนี - พาหุรัด;Borommaratchachonnani Bus Depot - Phahurat
+2244,TSB,4-50 (123),"อ้อมใหญ่ - สนามหลวง;Om Yai, Sam Phran - Sanam Luang"
+2245,TSB,4-51 (124),บ้านเอื้ออาทรศาลายา - สนามหลวง;Ban Eua Arthorn Salaya  - Sanam Luang
+2248,TSB,4-55 (163),สถานีรถไฟศาลายา- สถานีรถไฟฟ้าสนามกีฬาแห่งชาติ;Salaya - BTS National Stadium
+2251,BMTA,4-60 (509),หมู่บ้านเศรษฐกิจ - หมอชิต 2;Economic village - Mo Chit 2
+2254,BMTA,4-62 (539),อ้อมน้อย - อนุสาวรีย์ชัยสมรภูมิ;Omnoi - Victory Monument
+2257,TSB,4-63 (547),หมู่บ้านเอื้ออาทรศาลายา - ถนนตก;Eua Athon Salaya - Thanon Tok
+2258,BMTA,4-64 (556),วัดไร่ขิง - อนุสาวรีย์ประชาธิปไตย;Wat Rai Khing - Democracy Monument
+2261,TSB,4-8 (35),เคหะธนบุรี - บางลำพู;Thonburi Housing - Bang Lamphu
+2263,TSB,4-16 (85),บิ๊กซีสุขสวัสดิ์ - สถานีธนบุรี;Big C Suksawat - Thonburi Station
+2265,TSB,4-44 (80A),หมู่บ้าน วปอ. 11 - สวนหลวงพระราม 8;Thai NDC 11 Village - Suanluang Rama 8
+2266,TSB,4-49 (170),บรมราชชนนี - สถานีขนส่งหมอชิต 2;Borommaratchachonnani - Mochit 2
+2267,BMTA,3-21 (207),มหาวิทยาลัยรามคำแหง 2 - มหาวิทยาลัยรามคำแหง ;Ramkhamhaeng 2 - Ramkhamhaeng
+2268,BMTA,3-21 (207),มหาวิทยาลัยรามคำแหง 2 - มหาวิทยาลัยรามคำแหง ;Ramkhamhaeng 2 - Ramkhamhaeng
+2291,TSB,S3 (559),รังสิต - สนามบินสุวรรณภูมิ;Rangsit - Suvarnabhumi Airport
+2293,TSB,3-35 (1),เซ็นทรัลพระราม 3 - สนามหลวง;Central Rama III - Sanam Luang
+2294,TSB,3-36 (4),ท่าน้ำภาษีเจริญ - ท่าเรือคลองเตย;Phasi Charoen Pier - Bangkok Port (Klongtoey)
+2297,TSB,3-37 (12),ศูนย์วัฒนธรรมแห่งประเทศไทย - สถานีรถไฟฟ้าสนามไชย;Thailand Cultural Centre Station - MRT Sanam Chai
+2300,TSB,3-39 (14),ถนนตก - ศรีย่าน;Thanon Tok - Sriyan 
+2302,BMTA,3-40 (22),ถนนตก - แฮปปี้แลนด์;Thanon Tok - Happy Land
+2319,BMTA,3-51 (205),วงกลมอู่คลองเตย - เดอะมอลล์ท่าพระ (วนซ้าย);Klongtoey Depot - The mall Thapra
+2320,TSB,4-54E (157E),อ้อมใหญ่ - อนุสาวรีย์ชัยสมรภูมิ;Om Yai - Victory Monument
+2321,TSB,2-4 (30),วัดปากน้ำนนทบุรี - สายใต้ (ปิ่นเกล้า);Wat Paknam Nonthaburi - Southern Bus (Pinklao)
+2322,BMTA,4-5 (101),ท่าเรือพระประแดง - อู่บรมราชชนนี;Phra Pradaeng Pier - Borommaratchachonnani Bus Depot
+2326,TSB,2-8 (51),วัดปรางค์หลวง - บางเขน;Wat Pang Luang - Bang Khen
+2328,BMTA,2-47 (117),ศูนย์วัฒนธรรมแห่งประเทศไทย - ท่าเรือนนทบุรี;Thailand Cultural Center - Nonthaburi Pier
+2329,TSB,2-48 (122),แฮปปี้แลนด์- สถานีขนส่งผู้โดยสารกรุงเทพฯ (จตุจักร);Happy Land - Bangkok Bus Terminal (Chatuchak)
+2330,TSB,1-77 (26A),มีนบุรี - คลองเตย;Minburi - Khlong Toei
+2331,TSB,1-3 (34เสริม),บางเขน - หัวลำโพง;Bang Khen - Hua Lamphong
+2332,BMTA,1-10 (95),บางเขน - ARL หัวหมาก;Bangkhen - ARL Hua Mak Station
+2333,BMTA,1-27 (90),BTS หมอชิต - ปทุมธานี;BTS Mochit - Pathumthani
+2335,BMTA,1-29 (95เลียบด่วน),บางเขน - ม.รามคำแหง;Bang Khen - Ramkhamhaeng University
+2336,TSB,1-32E,บางเขน - สถานีรถไฟฟ้าตลาดพลู (ทางด่วน);Bang Khen - BTS Talat Phlu
+2337,TSB,1-33,บางเขน - สถานีรถไฟฟ้าบางซื่อ;Bang Khen - Bang Sue Railway Station
+2345,BMTA,1-53 (501),หมู่บ้านนักกีฬาแหลมทอง - ท่าช้าง;Nakkila Laem Thong Village - Tha Chang
+2347,TSB,1-62,มีนบุรี - กระทรวงพาณิชย์;Minburi - Ministry of Commerce
+2348,TSB,1-63,ปัฐวิกรณ์ - สวนหลวงพระราม 8 ;Patthawikon - Suan Luang Rama VIII
+2350,TSB,3-25E (552),ปากน้ำ - นิคมอุตสาหกรรมลาดกระบัง (ทางด่วน);Paknam - Industrial real estate agency in Bangkok
+2351,TSB,3-44,ท่าเรือคลองเตย - อนุสาวรีย์ชัยสมรภูมิ;Khlong Toei pier - Victory Monument
+2353,TSB,3-27,ปู่เจ้าสมิงพราย - สวนสยาม;Phuchao Saming Phray - Suan Sayam
+2362,BMTA,1-80E,สวนสยาม - MRT สนามไชย (ทางด่วน);Siam Park - MRT Sanam Chai
+2364,TSB,1-73L,วงกลมนิคมอุตสาหกรรมนำไกร - ร่มเกล้า (วนซ้าย);Nam Krai Industrial Estate - Rom Klao
+2365,TSB,1-71L,วงกลมลำผักชี - มีนบุรี - ฉลองกรุง (วนซ้าย);Lam Phak Chi - Minburi - Celebrating the capital 
+2366,TSB,1-64L,วงกลมซาฟารีเวิลด์ - นวลจันทร์ (วนซ้าย);Safari World - Nuanchan
+2371,BMTA,3-31,เมกาบางนา - บางบอน;Megabangna - Bang Bon
+2373,TSB,2-17L,วงกลมสถานีรถไฟบางซื่อ - ม.เกษตรศาสตร์ (วนซ้าย);Bang Sue Railway Station - Kasetsart University
+2374,TSB,2-18E (69E),ตลาดท่าอิฐ - รามคำแหง (ทางด่วน);Tha It Market - Ramkhamhaeng (Expressway)
+2375,BMTA,2-28,ตลาดบางบัวทอง - สถานีรถไฟฟ้าลุมพินี;Bang Bua Thong Market - BTS Lumpini
+2376,TSB,3-32,สำโรง - สวนสยาม;Samrong - Suan Sayam
+2378,TSB,3-34,บางนา - นิคมอุตสาหกรรมลาดกระบัง;Bang Na - Industrial real estate agency in Bangkok
+2380,BMTA,2-32E (70E),ประชานิเวศน์ 3 - สนามหลวง (ทางด่วน);Prachaniwet 3 - Sanam Luang
+2381,TSB,3-52L,วงกลมพระราม 3 - หัวลำโพง (วนซ้าย);Rama III - Hua Lamphong
+2382,TSB,3-53,สถานีรถไฟฟ้าหัวหมาก - เสาชิงช้า;Hua Mak station - The Giant Swing
+2383,BMTA,2-33,หมู่บ้านบัวทองเคหะ  - สถานีรถไฟฟ้าบางซื่อ;Baan Buathong Kheha - Bang Sue Railway Station
+2386,TSB,3-54,ท่าน้ำภาษีเจริญ - อนุสาวรีย์ชัยสมรภูมิ;Phasi Charoen Pier - Victory Monument
+2387,TSB,3-55,ท่าเรือคลองเตย - พระราม 7;Bangkok Port - Rama 7
+2390,TSB,2-34L,วงกลมสถานีรถไฟสามเสน - ดินแดง (วนซ้าย);Samsen Railway Station - Din Daeng
+2394,TSB,3-23E (513E),สำโรง - ศูนย์ราชการฯ แจ้งวัฒนะ (ทางด่วน);Samrong - Government Complex Chaeng Watthana
+2396,BMTA,2-53,วงกลมอนุสาวรีย์ชัยสมรภูมิ - รัชดาภิเษก (วนซ้าย);Victory Monument -  Ratchadapisek
+2399,BMTA,2-36,วัดคลองเสมียนตรา - ศูนย์ราชการฯ แจ้งวัฒนะ;Wat Khlong Samian Tra - Government Complex
+2400,TSB,4-10 (42L),วงกลมเสาชิงช้า - ท่าพระ (วนซ้าย);Sao Ching Cha - Tha Phra
+2401,BMTA,4-18 (105),สมุทรสาคร - พระราม 2 - สถานีรถไฟฟ้ากรุงธนบุรี;Samut Sakhon - Rama 2 - BTS Krung Thon Buri
+2402,TSB,4-19 (108L),วงกลมสถานีรถไฟฟ้าตลาดพลู - อนุสาวรีย์ชัยสมรภูมิ (วนซ้าย);BTS Talat Phlu - Victory Monument 
+2407,TSB,4-41 (57R),วงกลมตลิ่งขัน - ธนบุรี (วนขวา);Talingcha - Thonburi
+2408,TSB,4-52 (146L),วงกลม : บางแค - ตลิ่งชัน (วนซ้าย);Bang Khae - Taling Chan
+2409,TSB,4-56 (165),ศาลาธรรมสพน์ - สถานีรถไฟฟ้ากรุงธนบุรี;Salah Thammaphan - Krung Thonburi BTS Station
+2410,BMTA,4-57,วงกลมบรมราชชนนี - ทวีวัฒนา;Borommaratchachonnani - Thawi Watthana
+2417,TSB,4-67,สถานีรถไฟศาลายา - กระทรวงพาณิชย์;Sala Ya Railway Station - Ministry of Commerce
+2418,TSB,4-68,สวนผัก - ถนนตก;Suan Phak Rd. - Thanon Tok
+2419,BMTA,4-33E,พระประแดง - หมอชิต 2 (ทางด่วน);Phra Pradaeng - Mo Chit 2
+2420,BMTA,4-35,วงกลมคลองสาน - เทเวศร์ (วนซ้าย);Khlong San - Thewes
+2421,BMTA,4-69,บรมราชชนนี - พระราม 9;Borommaratchachonnani - Phra Ram 9
+2423,BMTA,4-70E,เซ็นทรัลศาลายา - สถานีรถไฟฟ้าหมอชิต    (ทางด่วน);Central Salaya - BTS Mo Chit
+2424,TSB,4-27E (173E),บางขุนเทียน - แฮปปี้แลนด์ (ทางด่วน);Bang Khun Thian - Happy Land (E)
+2425,TSB,4-28 (529),แสมดำ - อนุสาวรีย์ชัยสมรภูมิ;Samae Dam - Victory Monument
+2426,TSB,4-29E (529),แสมดำ - สถานีชนส่งผู้โดยสารกรุงเทพ (จตุจักร) (ทางด่วน);Samae Dam - Bangkok Bus Terminal (Chatuchak)
+2427,BMTA,4-2 (15),วงกลมBRT ราชพฤกษ์ - บางลำพู - สยาม (วนซ้าย);BRT Ratchapruek - Bang Lamphu - Siam
+2428,TSB,4-25 (147R),วงกลมเคหะธนบุรี - บางแค (วนขวา);Thonburi Housing - Bang Khae
+2429,TSB,1-76 (168L) ,วงกลมหมู่บ้านบัวขาว - มีนบุรี (วนซ้าย);Bua Khao Village - Minburi
+2431,TSB,4-34L,วงกลมเคหะธนบุรี - พระประแดง (วนซ้าย);Thonburi Housing - Phra Pradaeng
+2437,TSB,2-22 (175),ท่าน้ำนนทบุรี - ถนนตก;Nonthaburi Pier - Tok Road
+2457,BMTA,3-5 (23),ปู่เจ้าสมิงพราย - เทเวศร์;Pu Chao Saming Phrai - Thewet
+2460,BMTA,2-7 (50),พระราม 7 - สวนลุมพินี;RAMA VII Bridge - Lumphini Park
+2464,BMTA,3-42 (62),สาธุประดิษฐ์ - อนุสาวรีย์ชัยสมรภูมิ;Sathupradit - Victory Monument
+2470,TSB,4-13 (75),พุทธบูชา - หัวลำโพง;Buddha worship - Hua Lamphong
+2471,BMTA,2-43 (49),กรุงเทพอภิวัฒน์ - หัวลำโพง;Krung Thep Aphiwat - Hua Lamphong
+2472,BMTA,2-7 (50),พระราม 7 - สวนลุมพินี;RAMA VII Bridge - Lumphini Park
+2473,BMTA,1-38 (60),สวนสยาม - สถานีรถไฟฟ้าสนามไชย;Siam Park - MRT Sanam Chai
+2475,BMTA,63 เดิม,MRT พระนั่งเกล้า - อนุสาวรีย์ชัยสมรภูมิ;MRT Phra Nang Klao - Victory Monument
+2476,BMTA,2-14 (70),ประชานิเวศน์ 3 - สนามหลวง;Prachaniwet 3 - Sanamluang
+2477,TSB,3-45 (77),หมอชิต 2 - เซ็นทรัลพระราม 3;Mochit 2 - Central RAMA 3
+2482,TSB,2-19 (127),ตลาดบางบัวทอง - บางลำพู;Bang Buathong Market - Bang Lamphu
+2484,TSB,2-16 (104),ปากเกร็ด - หมอชิต 2;Pakkred - Mochit 2
+2491,BMTA,2-20 (134),ม.บัวทองเคหะ - หมอชิต 2;Buathong Keha Village - Mochit 2
+2494,BMTA,166 ศูนย์ราชการ,ศูนย์ราชการแจ้งวัฒนะ - อนุสาวรีย์ชัยสมรภูมิ;Government Complex - Victory Monument
+2497,BMTA,3-18 (145),แพรกษาบ่อดิน - หมอชิต 2;Praksa-Bodin - Mochit 2
+2499,BMTA,1-25 (543),ลำลูกกา คลอง 7 - บางเขน;Lumlukka Klong 7 - Bangkhen
+2501,BMTA,1-36 (26),มีนบุรี - หมอชิต 2;Minburi - Mo Chit 2
+2504,BMTA,2-37 (3),คลองสาน - กรุงเทพอภิวัฒน์;Klongsan - Krung Thep Aphiwat
+2506,BMTA,178 เสริม,นวมินทร์ - เกษตร;Nawamin - Kaset
+2510,BMTA,2-20 (134),ม.บัวทองเคหะ - หมอชิต 2;Buathong Keha Village - Mochit 2
+2515,BMTA,1-38 (60),สวนสยาม - สถานีรถไฟฟ้าสนามไชย;Siam Park - MRT Sanam Chai
+2516,BMTA,3-42 (62),สาธุประดิษฐ์ - อนุสาวรีย์ชัยสมรภูมิ;Sathupradit - Victory Monument
+2517,TSB,1-24E (538E),มทร.ธัญบุรี - รพ.สงฆ์ (ทางด่วน);RMUTT Thanyaburi - Priest Hospital (Expressway)
+2519,TSB,1-2E (34E),รังสิต - หัวลำโพง;Rangsit - Hua Lamphong 
+2572,BMTA,2-29,ไทรน้อย - เซ็นทรัลพระราม 2;Sai Noi- Central Rama 2
+2583,TSB,4-61 (515),ศาลายา - อนุสาวรีย์ชัยสมรภูมิ;Salaya - Victory Monument
+2587,TSB,3-11 (48),ม.รามคำแหง 2 - ท่าช้าง;Ramkhamhaeng 2 - Tha Chang
+2588,TSB,4-40 (56L),วงกลมสะพานกรุงธน - บางลำพู (วนซ้าย);Krungthon - Banglamphu
+2592,TSB,1-6 (52),ปากเกร็ด - หมอชิต 2;Pakkred - Mochit 2
+2593,TSB,1-13 (126),ศูนย์ราชการฯ แจ้งวัฒนะ - คลองตัน; Government Complex - Klong Tun
+2594,TSB,1-6 (52),ปากเกร็ด - หมอชิต 2;Pakkred - Mochit 2
+2595,TSB,3-6 (25),รร.ปทุมคงคา สมุทรปราการ - BTS เอกมัย;Pathumkongka Samutprakan - BTS Ekkamai
+2596,TSB,4-53 (149),เอกมัย - เซฟอี;Akkamai - SafeE
+2597,TSB,3-3 (11),สวนหลวง ร.9 - สนามกีฬาแห่งชาติ;Suan Luang Rama 9 - National Stadium
+2598,TSB,4-15 (82),ท่าน้ำพระประแดง - บางลำพู;Phra Pradaeng - บางลัมซู
+2599,TSB,1-15 (150),ปากเกร็ด - มีนบุรี;Pak Kret - Minburi
+2601,TSB,1-44 (113),มีนบุรี - หัวลำโพง;Minburi - Hua Lamphong
+2602,TSB,2-8 (51),วัดปรางค์หลวง - บางเขน;Wat Pang Luang - Bang Khen
+2603,TSB,2-35 (110),ประชานิเวศน์ 3 - เทเวศร์;Prachaniwet 3 - Thewet
+2605,TSB,4-51 (124),บ้านเอื้ออาทรศาลายา - สนามหลวง;Ban Eua Arthorn Salaya  - Sanam Luang
+2606,TSB,4-63 (547),หมู่บ้านเอื้ออาทรศาลายา - ถนนตก;Eua Athon Salaya - Thanon Tok
+2608,BMTA,3-49 (179),พระราม 7 - ศาลาว่าการ กทม.2;Phra Ram 7 - Bangkok City Hall 2
+2612,BMTA,3-30 (206),เมกาบางนา - บางเขน;Mega Bangna - Bang Khen
+2614,BMTA,1-57 (519),มีนบุรี - ท่าเรือคลองเตย;Minburi - Khlong Toei Port
+2615,BMTA,2-41 (36ก),ปัฐวิกรณ์ - อนุสาวรีย์ชัยสมรภูมิ;Patthavikon - Victory Monument
+2636,BMTA,1-8 (59),รังสิต - สนามหลวง;Rangsit - Sanamluang
+2638,BMTA,4-42 (79),ตลาดวงค์เจริญ - ราชประสงค์;Wongcharoen Market - Ratchaprasong
+2639,BMTA,3-19E,แพรกษา - สถานีขนส่งผู้โดยสารกรุงเทพฯ (จตุจักร) (ทางด่วน);Praksa  - Mochit 2
+2641,BMTA,4-7E (21E),วัดคู่สร้าง - จุฬาลงกรณ์มหาวิทยาลัย (ทางด่วน);Wat Kusang - Chulalongkorn University
+2642,BMTA,3-4E (23E),ปากน้ำ - เทเวศร์ (ทางด่วน);Paknam - Thewet
+2643,BMTA,1-36 (26),มีนบุรี - หมอชิต 2;Minburi - Mo Chit 2
+2644,BMTA,1-36 (26),มีนบุรี - หมอชิต 2;Minburi - Mo Chit 2
+2645,BMTA,4-9 (37),ท่าน้ำพระประแดง - จุฬาลงกรณ์มหาวิทยาลัย;Phra Pradaeng Pier - Chulalongkorn University
+2646,BMTA,1-38 (60),สวนสยาม - สถานีรถไฟฟ้าสนามไชย;Siam Park - MRT Sanam Chai
+2647,BMTA,4-14 (76),แสมดำ - ประตูน้ำ;Samaedam - Pratunam
+2648,BMTA,3-12E (102),แพรกษาบ่อดิน - เซ็นทรัลพระราม 3 (ทางด่วน);Praeksa Bodin - Central RAMA 3 (expressway)
+2649,BMTA,4-18 (105),สมุทรสาคร - พระราม 2 - สถานีรถไฟฟ้ากรุงธนบุรี;Samut Sakhon - Rama 2 - BTS Krung Thon Buri
+2650,BMTA,4-24E (141),อู่แสมดำ - จุฬาลงกรณ์;[E] Samaedam - Chulalongkorn
+2651,BMTA,3-17E (142),ฟาร์มจระเข้สมุทรปราการ - อู่แสมดำ (ทางด่วน);Samut Prakan Crocodile Farm - Samaedam (expressway)
+2652,BMTA,3-18 (145),แพรกษาบ่อดิน - หมอชิต 2;Praksa-Bodin - Mochit 2
+2653,BMTA,1-50,เคหะร่มเกล้า - อนุสาวรีย์ชัยสมรภูมิ;National Housing Authority Rom Klao - Victory Monument
+2654,BMTA,1-19 (510),ม.ธรรมศาสตร์ (ศูนย์รังสิต) - อนุสาวรีย์ชัยสมรภูมิ;Thammasat Rangsit - Victory Monument
+2655,BMTA,1-22E (522),อู่รังสิต - อนุสาวรีย์ชัยสมรภูมิ;Rangsit - Victory Monument
+2656,BMTA,A1,สนามบินดอนเมือง - หมอชิต 2;Donmueng Airport - Mochit 2
+2657,BMTA,A2,สนามบินดอนเมือง - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Donmueng Airport - Victory Monument (expressway)
+2658,BMTA,A3,สนามบินดอนเมือง - สวนลุมพินี (ทางด่วน);Donmueng Airport Bus Terminal - suan lum (expressway)
+2659,BMTA,4-4 (20),พระสมุทรเจดีย์ - ท่าดินแดง;Phra Samut Chedi - Tha Dindaeng
+2660,BMTA,3-22E (511),ฟาร์มจระเข้สมุทรปราการ - สายใต้ใหม่ (ตลิ่งชัน);Samut Prakan Crocodile Farm  - Southern bus (Talingchan)
+2661,BMTA,4-22E (138),อู่ราชประชา - หมอชิต 2;Rachpracha Depot - Mochit 2
+2662,BMTA,4-6 (21),วัดคู่สร้าง - มหานาค;Wat Kusang - Maha Nak
+2687,TSB,39,ตลาดไท - อนุสาวรีย์ชัยสมรภูมิ;TalaadThai - Victory Monument
+2689,TSB,1-56 (517X),พระจอมเกล้าลาดกระบัง - หมอชิต 2;KMITL - Mo Chit 2
+2690,TSB,1,ถนนตก - ท่าเตียน;Thanon Tok - Tha Tian
+2694,TSB,4-25 (147L),วงกลมเคหะธนบุรี - บางแค (วนซ้าย);Thonburi Housing - Bang Khae
+2695,TSB,4-52 (146R) ,วงกลม : บางแค - ตลิ่งชัน (วนขวา);Bang Khae - Taling Chan
+2696,TSB,4-41 (57L),วงกลมตลิ่งขัน - ธนบุรี (วนซ้าย);Talingcha - Thonburi
+2697,TSB,1-64R,วงกลมซาฟารีเวิลด์ - นวลจันทร์ (วนขวา);Safari World - Nuanchan
+2698,TSB,1-71R,วงกลมลำผักชี - มีนบุรี - ฉลองกรุง (วนขวา);Lam Phak Chi - Minburi - Celebrating the capital 
+2699,TSB,1-73R,วงกลมนิคมอุตสาหกรรมนำไกร - ร่มเกล้า (วนขวา);Nam Krai Industrial Estate - Rom Klao
+2700,TSB,1-76 (168R) ,วงกลมหมู่บ้านบัวขาว - มีนบุรี (วนขวา);Bua Khao Village - Minburi
+2701,TSB,2-17R,วงกลมสถานีรถไฟบางซื่อ - ม.เกษตรศาสตร์ (วนขวา);Bang Sue Railway Station - Kasetsart University
+2702,TSB,2-34R,วงกลมสถานีรถไฟสามเสน - ดินแดง (วนขวา);Samsen Railway Station - Din Daeng
+2703,BMTA,2-49 (156R) ,วงกลมอู่ใต้ทางด่วนรามอินทรา - ลาดพร้าว 71 (วนขวา);CircleRamintra - Ladprao 71
+2704,BMTA,2-53,วงกลมอนุสาวรีย์ชัยสมรภูมิ - รัชดาภิเษก (วนขวา);Victory Monument -  Ratchadapisek
+2705,BMTA,3-48 (137),วงกลมรัชดาภิเษก - รามคำแหง (วนขวา);CircleRatchadapisek - Ramkhamhaeng
+2706,BMTA,3-51 (205),วงกลมอู่คลองเตย - เดอะมอลล์ท่าพระ (วนขวา);Klongtoey Depot - The mall Thapra
+2707,TSB,3-52R,วงกลมพระราม 3 - หัวลำโพง (วนขวา);Rama III - Hua Lamphong
+2708,BMTA,4-2 (15),วงกลมBRT ราชพฤกษ์ - บางลำพู - สยาม (วนขวา);BRT Ratchapruek - Bang Lamphu - Siam
+2709,TSB,4-10 (42R),วงกลมเสาชิงช้า - ท่าพระ (วนขวา);Sao Ching Cha - Tha Phra
+2710,TSB,4-19 (108R),วงกลมสถานีรถไฟฟ้าตลาดพลู - อนุสาวรีย์ชัยสมรภูมิ (วนขวา);BTS Talat Phlu - Victory Monument 
+2711,TSB,4-34R,วงกลมเคหะธนบุรี - พระประแดง (วนขวา);Thonburi Housing - Phra Pradaeng
+2712,BMTA,4-35,วงกลมคลองสาน - เทเวศร์ (วนขวา);Khlong San - Thewes
+2713,TSB,4-40 (56R),วงกลมสะพานกรุงธน - บางลำพู (วนขวา);Krungthon - Banglamphu
+2714,BMTA,4-57,วงกลมบรมราชชนนี - ทวีวัฒนา;Borommaratchachonnani - Thawi Watthana
+2717,BMTA,2-9 (53L) ,สนามหลวง - เทเวศร์  (วนซ้าย);Sanamluang - Thewet
+2728,BMTA,5,อู่กำแพงเพชร - สะพานพุทธ;Kamphaeng Phet Bus Depot - Saphan Phut Bus Station
+2745,BMTA,3-31 เสริม,เมกาบางนา - สีลม;Megabangna - Si Lom
+2830,BMTA,M1,MRT ท่าพระ - สนามหลวง;MRT Tha Phra - Sanam Luang
+2831,BMTA,M2,MRT สนามไชย - สนามหลวง;MRT Sanam Chai - Sanam Luang
+2836,BMTA,M7,อนุสาวรีย์ชัยฯ (ฝั่งพญาไท) - สนามหลวง;Victory Monument (Phaya Thai Side) - Sanam Luang
+2837,BMTA,M8,สถานีกลางกรุงเทพอภิวัฒน์ - สนามหลวง;Krung Thep Aphiwat Central Terminal Station - Sanam Luang
+2838,BMTA,M9,สายใต้ใหม่ (ตลิ่งชัน) - สนามหลวง;Southern Bus Terminal (Taling Chan) - Sanam Luang
+2846,BMTA,M16,ประตูเทวาภิรมย์ - สนามหลวง;Deva Phirom Gate - Sanam Luang
+2959,BMTA,4-9 (37),ท่าน้ำพระประแดง - จุฬาลงกรณ์มหาวิทยาลัย;Phra Pradaeng Pier - Chulalongkorn University
+2986,BMTA,2-5 (32),ปากเกร็ด - วัดโพธิ์;Pak Kret - Wat Pho
+3200,TSB,39,ตลาดไท - อนุสาวรีย์ชัยสมรภูมิ;TalaadThai - Victory Monument
+3201,BMTA,3-5 (23),ปู่เจ้าสมิงพราย - เทเวศร์;Pu Chao Saming Phrai - Thewet
+3202,BMTA,1-36 (26),มีนบุรี - หมอชิต 2;Minburi - Mo Chit 2
+3204,BMTA,4-43 (80),วัดศรีนวลธรรมวิมล - สนามหลวง;Wat Srinualthammawimol - Sanamluang
+3206,BMTA,3-30 (206),เมกาบางนา - บางเขน;Mega Bangna - Bang Khen
+3260,TSB,3-26E (537E),สถาบันการแพทย์จักรีนฤบดินทร์ - โรงพยาบาลรามาธิบดี (ทางด่วน);Chakri Naruebodindra Medical Institute - Ramathibodi Hospital
+3273,TSB,S6A (555A),สนามบินดอนเมือง - สนามบินสุวรรณภูมิ;Don Mueang Airport - Suvarnabhumi Airport
+3326,BMTA,2-40 (36),อู่พระราม 9 - สี่พระยา;RAMA 9 - Siphaya
+3413,BMTA,1-57 (519),มีนบุรี - ท่าเรือคลองเตย;Minburi - Khlong Toei Port
+3414,BMTA,3-24E (536),ปากน้ำ - สถานีขนส่งผู้โดยสารกรุงเทพ (จตุจักร) หมอชิต 2 (ทางด่วน);Pak nam - Bangkok Bus Terminal (Chatuchak) (Mo Chit 2)
+3415,BMTA,1-22E (522),อู่รังสิต - อนุสาวรีย์ชัยสมรภูมิ;Rangsit - Victory Monument
+3416,BMTA,1-57 (519),มีนบุรี - ท่าเรือคลองเตย;Minburi - Khlong Toei Port
+3417,BMTA,1-55E (514E),มีนบุรี - ท่าเรือสี่พระยา (ทางด่วน);Minburi - Si Phraya
+3418,BMTA,1-54 (514),มีนบุรี - สถานีรถไฟฟ้าลุมพินี;Minburi - MRT Lumphini
+3420,BMTA,1-20E (510E),ม.ธรรมศาสตร์ (ศูนย์รังสิต) - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Thammasat Rangsit - Victory Monument (Expressway)
+3422,BMTA,1-53 (501),หมู่บ้านนักกีฬาแหลมทอง - ท่าช้าง;Nakkila Laem Thong Village - Tha Chang
+3423,BMTA,2-52 (204),หมอชิต 2 - ท่าน้ำราชวงศ์;Mochit - Ratchawong Pier
+3425,BMTA,3-48 (137),วงกลมรัชดาภิเษก - รามคำแหง (วนซ้าย);CircleRatchadapisek - Ramkhamhaeng
+3426,BMTA,3-48 (137),วงกลมรัชดาภิเษก - รามคำแหง (วนขวา);CircleRatchadapisek - Ramkhamhaeng
+3427,BMTA,1-14E,บางเขน - สำโรง (ทางด่วน);Samrong - Bangkhen
+3435,BMTA,A4,สนามบินดอนเมือง - สนามหลวง (ทางด่วน);Donmueng Airport - Sanamluang (expressway)
+3437,BMTA,3-46 (72),คลองเตย - เทเวศร์;Klongtoey - Thewet
+3439,BMTA,4-12 (68),แสมดำ - บางลำพู;Samae Dam - Bang Lamphu
+3440,BMTA,3-43 (67),วัดเสมียนนารี - เซ็นทรัลพระราม 3;Temple Samiennaree - Central Rama 3
+3441,BMTA,1-35E (26E),มีนบุรี - อนุสาวรีย์ชัยสมรภูมิ (ทางด่วน);Minburi - Victory Monument
+3443,BMTA,3-7E (25),แพรกษาบ่อดิน - สนามหลวง;Phraeksa Bo Din - Sanam Luang
+3444,BMTA,3-7E (25),แพรกษาบ่อดิน - สนามหลวง;Phraeksa Bo Din - Sanam Luang
+3445,BMTA,3-4E (23E),ปากน้ำ - เทเวศร์ (ทางด่วน);Paknam - Thewet
+3446,BMTA,4-2 (15),วงกลมBRT ราชพฤกษ์ - บางลำพู - สยาม (วนซ้าย);BRT Ratchapruek - Bang Lamphu - Siam
+3447,BMTA,4-2 (15),วงกลมBRT ราชพฤกษ์ - บางลำพู - สยาม (วนขวา);BRT Ratchapruek - Bang Lamphu - Siam
+3450,BMTA,2-37 (3),คลองสาน - กรุงเทพอภิวัฒน์;Klongsan - Krung Thep Aphiwat
+3451,BMTA,2-36,วัดคลองเสมียนตรา - ศูนย์ราชการฯ แจ้งวัฒนะ;Wat Khlong Samian Tra - Government Complex
+3452,BMTA,2-29,ไทรน้อย - เซ็นทรัลพระราม 2;Sai Noi - Central Rama 2
+3453,BMTA,1-50,เคหะร่มเกล้า - อนุสาวรีย์ชัยสมรภูมิ;National Housing Authority Rom Klao - Victory Monument
+3466,TSB,4-17 (88),ม.เทคโนโลยีพระจอมเกล้าธนบุรี (บางขุนเทียน) - สถานีรถไฟฟ้าตลาดพลู;KMUTT Bangkhunthian - BTS Krung Thon Buri
+3467,BMTA,2-44 (54),อู่พระราม 9 - สุทธิสาร - โบสถ์แม่พระ (วนวนขวา);RAMA 9 - Sutthisan - Fatima Church ((Turn right))
+3468,BMTA,68 เทียนทะเล,บางลำพู - มจธ. - วัดสหธรรมาราม;Bang Lamphu - KMUTT - Wat Sahathammaram
+3469,BMTA,4-12 (68),แสมดำ - บางลำพู;Samae Dam - Bang Lamphu
+3473,BMTA,3-51 (205),วงกลมอู่คลองเตย - เดอะมอลล์ท่าพระ (วนขวา);Klongtoey Depot - The mall Thapra
+3474,BMTA,3-51 (205),วงกลมอู่คลองเตย - เดอะมอลล์ท่าพระ (วนซ้าย);Klongtoey Depot - The mall Thapra
+3476,BMTA,2-46,สวนสยาม - สถานีรถไฟฟ้าสนามกีฬาแห่งชาติ;Siam Park - National Stadium BTS Station
