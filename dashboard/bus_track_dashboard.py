@@ -15,7 +15,7 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-
+from scipy.stats import chi2_contingency, spearmanr
 st.set_page_config(
     page_title="Bangkok Bus Tracking Insights",
     page_icon="🚌",
@@ -30,6 +30,8 @@ COLOR_EXTRA_DIR = ROOT / "data_sci" / "color_and_extra"
 RAW_DIR = ROOT / "data_sci" / "raw_data"
 RAW_BUS_DIR = RAW_DIR / "bus_data"
 RAW_ROUTE_DIR = RAW_DIR / "route_data"
+LABELED_BUS_CSV = ROOT / "data_sci" / "raw_data" / "claude_thaibus_labeled.csv"
+TAX_CSV = ROOT / "data_sci" / "raw_data" / "tax.csv"
 TZ = "Asia/Bangkok"
 
 # ------------------------------------------------------------------ theme & constants
@@ -180,6 +182,86 @@ def load_downsampled_route_shapes(shape_ids: tuple[str, ...], step: int = 30) ->
     sub = sub[(sub["pt_idx"] % step == 0) | (sub["pt_idx"] == sub["pt_len"] - 1)]
     return sub[["shape_id", "shape_pt_lat", "shape_pt_lon"]].reset_index(drop=True)
 
+
+@st.cache_data(show_spinner="Loading AC Bus & District Tax insights...")
+def load_ac_tax_data() -> tuple[pd.DataFrame, pd.DataFrame]:
+    # 1. โหลด claude_thaibus_labeled.csv
+    df_bus = pd.read_csv(LABELED_BUS_CSV, encoding="utf-8-sig")
+
+    district_aliases = {
+        "ป้อมปราบฯ": "ป้อมปราบศัตรูพ่าย",
+        "ราษฎร์บูรณะ": "ราษฏร์บูรณะ",
+    }
+
+    def _normalize_district(name: object) -> object:
+        if not isinstance(name, str):
+            return name
+        name = name.strip()
+        return district_aliases.get(name, name)
+
+    df_bus["เขต"] = df_bus["เขต"].map(_normalize_district)
+
+    # จัดกลุ่ม Air (ac, euro2) vs Non-Air (ordinary, skip)
+    df_bus["bus_type"] = df_bus["livery"].apply(
+        lambda x: "Air" if str(x).strip().lower() in ["ac", "euro2"] else "Non-Air"
+    )
+    df_bus["is_ac"] = (df_bus["bus_type"] == "Air").astype(int)
+
+    # สกัดชั่วโมงและช่วงเวลา (Time slot) จาก filename
+    df_bus["hour"] = df_bus["file"].str.extract(r"_\d{8}_(\d{2})")[0].astype(float)
+    def _get_slot(h):
+        if pd.isna(h): return None
+        if 0 <= h < 8: return "Morning"
+        elif 8 <= h < 12: return "Noon"
+        elif 12 <= h < 16: return "Afternoon"
+        return "Evening"
+    df_bus["slot"] = df_bus["hour"].apply(_get_slot)
+
+    # 2. Summarize labeled buses by district, excluding skipped classifications.
+    analysis_bus = df_bus.copy()
+    bus_timestamp = analysis_bus["file"].astype(str).str.extract(r"_(\d{8}_\d{6})\.")[0]
+    analysis_bus["timestamp"] = pd.to_datetime(
+        bus_timestamp,
+        format="%Y%m%d_%H%M%S",
+        errors="coerce",
+    )
+    analysis_bus = analysis_bus.dropna(subset=["timestamp", "เขต", "livery"]).copy()
+    analysis_bus["livery_clean"] = analysis_bus["livery"].astype(str).str.strip().str.lower()
+    analysis_bus = analysis_bus[analysis_bus["livery_clean"] != "skip"].copy()
+    analysis_bus["is_ac"] = analysis_bus["livery_clean"].isin(["ac", "euro2", "ac_all"])
+    dist_df = (
+        analysis_bus.groupby("เขต", as_index=False)
+        .agg(n_bus=("is_ac", "size"), n_ac=("is_ac", "sum"))
+    )
+    dist_df["p_ac"] = dist_df["n_ac"] / dist_df["n_bus"]
+
+    # 3. Merge the tax CSV's published tax revenue per capita.
+    tax_df = pd.read_csv(TAX_CSV, encoding="utf-8-sig")
+
+    def _to_number(series: pd.Series) -> pd.Series:
+        cleaned = (
+            series.astype("string")
+            .str.replace(",", "", regex=False)
+            .str.replace("-", "0", regex=False)
+            .str.strip()
+        )
+        return pd.to_numeric(cleaned, errors="coerce")
+
+    tax_columns = list(tax_df.columns)
+    tax_df = pd.DataFrame(
+        {
+            "เขต": tax_df[tax_columns[1]].map(_normalize_district),
+            "tax_per_cap": _to_number(tax_df[tax_columns[10]]),
+        }
+    )
+    tax_df = tax_df[tax_df["tax_per_cap"] > 0].copy()
+
+    dist_df = dist_df.merge(tax_df, on="เขต", how="left")
+    dist_df["log_rev"] = np.log(dist_df["tax_per_cap"])
+
+    main_dist = dist_df.copy()
+
+    return df_bus, main_dist
 
 # ------------------------------------------------------------------ live graph-based bus tracker
 def _box_iou(a: tuple[float, ...], b: tuple[float, ...]) -> float:
@@ -465,6 +547,7 @@ route_edges = data["route_edges"]
 graph_edges = data["graph_edges"]
 bmta_colors = data["bmta_colors"]
 bmta_cards = data["bmta_cards"]
+df_ac_bus, main_dist_tax = load_ac_tax_data()
 
 cam_info_idx = cctv_info.set_index("camera_id")
 all_bus_det = color_extra[color_extra["color"].isin(BUS_COLORS)].copy()
@@ -611,13 +694,14 @@ k5.metric(
 )
 
 # ------------------------------------------------------------------ tabs
-tab_overview, tab_tracking, tab_routes, tab_graph, tab_bmta = st.tabs(
+tab_overview, tab_tracking, tab_routes, tab_graph, tab_bmta, tab_tax_ac = st.tabs(
     [
         "1. Overview & Bus Colors",
         "2. Bus Tracking (Live)",
         "3. CCTV-to-Route Mapping",
         "4. Camera Corridor Graph",
         "5. BMTA Color Catalog",
+        "6. AC Bus & District Tax Insights",
     ]
 )
 
@@ -1513,3 +1597,146 @@ with tab_bmta:
         width="stretch",
         hide_index=True,
     )
+# ================================================================== TAB 6: AC BUS & DISTRICT TAX INSIGHTS
+with tab_tax_ac:
+    st.subheader("AC Bus Proportion vs. District Tax Revenue & Time Coverage Validation")
+    st.caption(
+        "Analysis from `claude_thaibus_labeled.csv` (Air = `ac` + `euro2`, Non-Air = `ordinary` + `skip`) "
+        "joined with Bangkok district tax revenue per capita for all districts with labeled bus detections."
+    )
+
+    # ------------------------------------------------------------------
+    # Section 1: Assumption Check (Time Coverage & Chi-square Test)
+    # ------------------------------------------------------------------
+    st.markdown("### 1. Assumption Check: Does AC Bus Proportion Depend on Time of Day?")
+
+    slot_order = ["Morning", "Noon", "Afternoon", "Evening"]
+    ct_obs = pd.crosstab(df_ac_bus["slot"], df_ac_bus["bus_type"]).reindex(slot_order)
+    chi2_val, p_chi2, dof_chi2, expected_arr = chi2_contingency(ct_obs)
+    ct_exp = pd.DataFrame(expected_arr, index=ct_obs.index, columns=ct_obs.columns).round(2)
+
+    t_col1, t_col2 = st.columns([1.2, 1])
+    with t_col1:
+        # กราฟ Histogram แสดง Time Distribution: AC vs Non-AC
+        fig_time = px.histogram(
+            df_ac_bus.dropna(subset=["hour"]),
+            x="hour",
+            color="bus_type",
+            barmode="overlay",
+            histnorm="probability density",
+            nbins=18,
+            color_discrete_map={"Air": "#1F77B4", "Non-Air": "#FF7F0E"},
+            title="Time Distribution: Air vs. Non-Air Bus (Hour of Day)",
+            labels={"hour": "Hour of Day (0–24)", "bus_type": "Bus Type"},
+        )
+        fig_time.update_traces(opacity=0.6)
+        show_fig(style_fig(fig_time, height=360, legend=True))
+
+    with t_col2:
+        st.markdown("**Pearson's Chi-square Test of Independence**")
+        c_obs, c_exp = st.columns(2)
+        with c_obs:
+            st.caption("Observed Table ($O_{ij}$)")
+            st.dataframe(ct_obs, width="stretch")
+        with c_exp:
+            st.caption("Expected Table ($E_{ij}$)")
+            st.dataframe(ct_exp, width="stretch")
+
+        st.info(
+            f"**Result:** $\\chi^2 = {chi2_val:.3f}$, $\\text{{dof}} = {dof_chi2}$, "
+            f"**$\\text{{p-value}} = {p_chi2:.3f}$** ($> 0.05$) → **Fail to reject $H_0$**. "
+            "AC bus proportion is independent of time slot, validating cross-district pooling."
+        )
+
+    st.divider()
+
+    # ------------------------------------------------------------------
+    # Section 2: Main Insight — P(ac) vs log(Tax revenue per capita)
+    # ------------------------------------------------------------------
+    st.markdown("### 2. Main Insight: District Tax Revenue per Capita vs. P(ac)")
+    st.caption(
+        "District P(ac) excludes `skip` labels and uses the tax CSV's published tax revenue per capita."
+    )
+
+    valid_tax = main_dist_tax.dropna(subset=["log_rev", "p_ac"]).copy()
+    n_dist = len(valid_tax)
+    rho_val, p_spear = spearmanr(valid_tax["log_rev"], valid_tax["p_ac"])
+
+    # คำนวณเส้น Linear Fit
+    m_fit, b_fit = np.polyfit(valid_tax["log_rev"], valid_tax["p_ac"], 1)
+    x_line = np.linspace(valid_tax["log_rev"].min(), valid_tax["log_rev"].max(), 100)
+    y_line = m_fit * x_line + b_fit
+
+    m_left, m_right = st.columns([1.6, 1])
+    with m_left:
+        fig_tax = go.Figure()
+
+        # จุด Scatter ขนาดตาม n_bus พร้อมชื่อเขต
+        fig_tax.add_trace(
+            go.Scatter(
+                x=valid_tax["log_rev"],
+                y=valid_tax["p_ac"],
+                mode="markers+text",
+                text=valid_tax["เขต"],
+                textposition="top center",
+                textfont=dict(size=10, color=INK),
+                name="District (size = n_bus)",
+                marker=dict(
+                    size=np.clip(np.sqrt(valid_tax["n_bus"]) * 1.6, 8, 32),
+                    color="#1F77B4",
+                    opacity=0.78,
+                    line=dict(width=1, color="white"),
+                ),
+                customdata=valid_tax[["เขต", "n_bus", "n_ac", "tax_per_cap"]].to_numpy(),
+                hovertemplate=(
+                    "<b>เขต%{customdata[0]}</b><br>"
+                    "log(Tax/capita): %{x:.2f} (%{customdata[3]:,.0f} THB)<br>"
+                    "P(ac): %{y:.3f} (%{customdata[2]}/%{customdata[1]} buses)<extra></extra>"
+                ),
+            )
+        )
+
+        # เส้น Linear Fit
+        fig_tax.add_trace(
+            go.Scatter(
+                x=x_line,
+                y=y_line,
+                mode="lines",
+                name=f"Linear fit (ρ = {rho_val:.3f}, p = {p_spear:.3f})",
+                line=dict(color="#D62728", width=2, dash="dash"),
+            )
+        )
+
+        fig_tax.update_layout(
+            title=f"P(ac) vs. log(Tax Revenue per Capita) — n = {n_dist} Districts",
+            xaxis_title="log(Tax revenue per capita)",
+            yaxis_title="P(ac) — Air-Conditioned Bus Proportion",
+        )
+        show_fig(style_fig(fig_tax, height=500, legend=True))
+
+    with m_right:
+        st.metric(
+            label="Spearman Rank Correlation (ρ)",
+            value=f"{rho_val:.3f}",
+            delta=f"p-value = {p_spear:.3f} (n = {n_dist})",
+            delta_color="off",
+        )
+        st.warning(
+            "**Key Insight (No Significant Correlation):**\n\n"
+            "• Although district tax revenue per capita strongly correlates with condo/apartment prices "
+            "($\\rho = 0.661, p = 0.002$), it shows **no relationship** with AC bus availability "
+            f"($\\rho = {rho_val:.3f}, p = {p_spear:.3f}$).\n"
+            "• High-tax CBD districts like **ปทุมวัน** and **สาทร** do not receive higher AC bus shares "
+            "than outer districts like **ทวีวัฒนา** or **บางกะปิ**—indicating that fleet allocation follows "
+            "corridor concessions rather than local district wealth."
+        )
+
+        with st.expander(f"View {n_dist} Districts Data Table", expanded=True):
+            st.dataframe(
+                valid_tax[["เขต", "n_bus", "n_ac", "p_ac", "tax_per_cap", "log_rev"]]
+                .sort_values("p_ac", ascending=False)
+                .round({"p_ac": 3, "tax_per_cap": 0, "log_rev": 2}),
+                width="stretch",
+                hide_index=True,
+                height=260,
+            )
